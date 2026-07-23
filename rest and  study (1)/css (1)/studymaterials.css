@@ -1,0 +1,135 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Cairo", sans-serif;
+}
+
+body{
+
+    background: linear-gradient(135deg,#f8f7f4,#ece9df);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-wrap:wrap;
+
+    gap:25px;
+
+    min-height:100vh;
+
+    padding:40px;
+
+}
+
+/* Links */
+
+a{
+
+    text-decoration:none;
+
+}
+
+/* Subject Card */
+
+.div{
+
+    width:240px;
+    height:120px;
+
+    background:#ffffff;
+
+    border-radius:20px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    border-top:5px solid #d4af37;
+
+    box-shadow:0 10px 25px rgba(15,42,74,.12);
+
+    transition:.35s ease;
+
+}
+
+/* Text */
+
+.div p{
+
+    color:#0f2a4a;
+
+    font-size:22px;
+
+    font-weight:700;
+
+    text-align:center;
+
+    transition:.35s;
+
+}
+
+/* Hover */
+
+.div:hover{
+
+    background:linear-gradient(135deg,#0f2a4a 0%,#1a4273 100%);
+
+    transform:translateY(-10px);
+
+    border-top:5px solid #27ae60;
+
+    box-shadow:
+    0 0 20px rgba(39,174,96,.25),
+    0 15px 35px rgba(15,42,74,.35);
+
+    cursor:pointer;
+
+}
+
+.div:hover p{
+
+    color:#ffffff;
+
+}
+
+/* Active Click */
+
+.div:active{
+
+    transform:scale(.96);
+
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    body{
+
+        padding:20px;
+
+        gap:20px;
+
+    }
+
+    .div{
+
+        width:90%;
+
+        max-width:320px;
+
+        height:100px;
+
+    }
+
+    .div p{
+
+        font-size:20px;
+
+    }
+
+}

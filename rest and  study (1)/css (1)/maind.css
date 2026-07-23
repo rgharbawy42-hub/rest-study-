@@ -1,0 +1,104 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Tajawal',sans-serif;
+}
+
+
+/* الوضع الداكن */
+
+body{
+    background:#0B1118;
+    color:#F5F5F5;
+    text-align:center;
+    transition:.4s;
+    padding:30px;
+
+}
+
+.logo{
+    width:500px;
+    border-radius:20px;
+    margin:20px auto;
+    display:block;
+    height: 300px;
+        transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+
+}
+
+.logo:hover {
+    transform: scale(1.05) rotate(1deg);
+}
+
+
+.div1{
+    width:80%;
+    margin:20px auto;
+    padding:20px;
+    background:white;
+    border-radius:15px;
+    line-height:2;
+    box-shadow:5px 5px 15px #f1c40f);
+    transition:0.4s;
+}
+
+.timeorganither,
+.request1{
+    width:320px;
+    margin:20px auto;
+    padding:15px;
+    background:#4F8F58;
+    color:white;
+    border-radius:12px;
+    font-size:20px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.timeorganither:hover,
+.request1:hover{
+    background:#D4A63A;
+    transform:translateY(-4px);
+}
+
+a{
+    text-decoration:none;
+}
+
+/* زر الدارك مود */
+
+#www{
+    position:fixed;
+    left:20px;
+    top:20px;
+    padding:10px 18px;
+    border:none;
+    border-radius:8px;
+    background:#D4A63A;
+    color:white;
+    cursor:pointer;
+    font-size:16px;
+}
+
+/* عناصر الوضع الداكن */
+
+body .div1{
+    background:#121A22;
+    color:#F5F5F5;
+    border:1px solid #26323C;
+}
+
+body .timeorganither,
+body .request1{
+    background:#1E3A2F;
+}
+
+body .timeorganither:hover,
+body .request1:hover{
+    background:#D4A63A;
+}
+
+body #www{
+    background:#4F8F58;
+}

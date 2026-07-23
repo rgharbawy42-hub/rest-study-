@@ -1,0 +1,303 @@
+اللغةالعربية 
+  رضا فاروق
+  محمد صلاح
+  محمد غزال
+  محمد صفوت
+
+اللغة الانجليزية
+  عبد الله الشافعي
+  عمر مكاوي
+  محمد رضوان
+  احمد طارق
+
+الرياضيات
+  لطفي زهلران 
+  امين طارق
+  محمد جمال
+  محمد غزاوي
+
+تاريخ
+  احمد عادل
+  عطا زكي
+  بلال المنسي
+  محمد فوزي
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="teacher-card">
+    <!-- بنر المدرس العريض في الأعلى -->
+    <div class="banner-container">
+        <img src="images/integrated_sciences/khaled_saqr_banner.jpg" alt="مستر خالد صقر" class="teacher-banner">
+    </div>
+    
+    <!-- محتوى الكارت (الاسم، النبذة، وأسلوب الشرح) -->
+    <div class="card-content">
+        <h3 class="teacher-name">مستر خالد صقر</h3>
+        <p class="teacher-bio">من أشهر مدرسي العلوم والكيمياء، يتميز بشرحه المفصل لكل جزئية في المنهج مع التركيز العالي على نواتج التعلم وحل الأفكار المتنوعة.</p>
+        
+        <!-- الميزة الذكية التي اقترحتِها: ملاءمة أسلوب الطالب -->
+        <div class="learning-style-section">
+            <span class="style-title">مناسب جداً لـ:</span>
+            <div class="tags-container">
+                <span class="tag visual">الطلاب البصريين</span>
+                <span class="tag practical">عشاق الحل والتطبيق</span>
+            </div>
+        </div>
+        
+        <!-- زر الانتقال الحماسي -->
+        <a href="https://youtube.com/..." target="_blank" class="visit-btn">
+            <span>ابدأ التعلم الآن</span>
+            <i class="fas fa-play-circle"></i>
+        </a>
+    </div>
+</div>
+
+
+
+/* تنسيق الكارت الأساسي */
+.teacher-card {
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+    margin: 25px auto;
+    max-width: 900px;
+    overflow: hidden;
+    transition: all 0.3s ease-in-out;
+    direction: rtl; /* ليكون متناسقاً مع اللغة العربية */
+}
+
+/* تأثير حماسي عند مرور الماوس (يتأرجح الكارت قليلاً وتزداد ظلاله) */
+.teacher-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+/* ضبط البنر */
+.teacher-banner {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* محتوى الكارت */
+.card-content {
+    padding: 20px 25px;
+}
+
+.teacher-name {
+    font-size: 22px;
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+.teacher-bio {
+    font-size: 15px;
+    color: #7f8c8d;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+/* تنسيق وسوم أسلوب المذاكرة */
+.learning-style-section {
+    margin-bottom: 20px;
+    border-top: 1px solid #f1f1f1;
+    padding-top: 15px;
+}
+
+.style-title {
+    font-size: 14px;
+    font-weight: bold;
+    color: #34495e;
+    margin-left: 10px;
+}
+
+.tags-container {
+    display: inline-flex;
+    gap: 10px;
+}
+
+.tag {
+    padding: 5px 12px;
+    border-radius: 15px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+/* ألوان مخصصة لكل نوع استيعاب */
+.tag.visual { background: #e3f2fd; color: #1e88e5; }
+.tag.practical { background: #e8f5e9; color: #43a047; }
+.tag.auditory { background: #fff3e0; color: #fb8c00; }
+
+/* زر الانتقال الحماسي */
+.visit-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: linear-gradient(135deg, #f1c40f, #f39c12); /* لون ذهبي حماسي */
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.visit-btn:hover {
+    background: linear-gradient(135deg, #f39c12, #e67e22);
+}
+
+
+
+body {
+    background-image: url(../imgs/backgrounds/babyblue.jpg); /* حط هنا مسار أو رابط الصورة */
+    background-size: cover;                  /* بتخلي الصورة تغطي الشاشة كلها بدون ما تتكرر */
+    background-position: center;              /* بتخلي السنتر أو نص الصورة في نص الشاشة */
+    background-repeat: no-repeat;            /* بتمنع تكرار الصورة لو الشاشة أكبر منها */
+    background-attachment: fixed;            /* (اختياري) بتثبت الخلفية ومبتتحركش مع السكرول */
+}
+
+
+
+
+
+
+
+محمد صلاح
+
+
+imgs/arabic/mohamed salah.jpg
+
+        <p class="teacher-bio">  "صاحب شفرة اللغة العربية وبساطتها"
+مستر محمد صلاح هو أحد أبرز وأشهر معلمي اللغة العربية للمرحلة الثانوية 
+في مصر. عُرف بشعاره الشهير "بسطتهالك"،
+ وقدرته العجيبة على تحويل منهج العربي المعقد (خصوصاً النحو والبلاغة) 
+إلى جرعات ترفيهية وتعليمية خفيفة. يمتلك أسلوباً شبابياً قريباً
+ جداً من عقول الطلبة، مما جعله مقصداً لكل طالب يبحث عن التميز بدون تعقيد</p>.
+
+                <span class="tag visual">الطلاب البصريين و السمعيين</span>
+                <span class="tag practical">عشاق الخرايط الذهنيةوالتلخيص</span>
+
+
+https://www.youtube.com/@mohamedsalah.bassthalk
+
+
+
+  <!--مستر رضا فاروق-->      
+ <div class="teacher-card">
+    <!-- بنر المدرس العريض في الأعلى -->
+    <div class="banner-container">
+        <img src="imgs/arabic/reda farouq.jpg" alt="مستر خالد صقر" class="teacher-banner">
+    </div>
+    
+    <!-- محتوى الكارت (الاسم، النبذة، وأسلوب الشرح) -->
+    <div class="card-content">
+        <h3 class="teacher-name">مستر رضا فاروق</h3>
+        <p class="teacher-bio">كبير معلمي لغة الضاد.. مدرسة الالتزام والتأسيس العميق"
+مستر رضا فاروق هو أحد عمالقة تدريس اللغة العربية للمرحلة الثانوية في مصر
+. يُمثّل المدرسة الأكاديمية الفخمة؛ حيث يدمج بين الهيبة والالتزام الشديد وبين التأسيس الحقيقي 
+من الصفر. يُعرف بمحاضراته الشاملة والطويلة التي لا تترك تفصيلة 
+واحدة في المنهج، وشعاره الدائم هو "العمل والاجتهاد والصبر" للوصول للدرجة النهائية.
+        </p>
+        <!-- الميزة الذكية التي اقترحتِها: ملاءمة أسلوب الطالب -->
+        <div class="learning-style-section">
+            <span class="style-title">مناسب جداً لـ:</span>
+            <div class="tags-container">
+                <span class="tag visual">الطلاب البصريين والتحليليين</span>
+                <span class="tag practical">عشاق التفاصيل والحصص الشاملة </span>
+            </div>
+        </div>
+        
+        <!-- زر الانتقال الحماسي -->
+        <a href="https://www.youtube.com/@RedaElFaroukOfficial" target="_blank" class="visit-btn">
+            <span>ابدأ التعلم الآن</span>
+            <i class="fas fa-play-circle"></i>
+        </a>
+    </div>
+</div>
+
+
+
+
+
+    <!--محمد غزال -->
+ <div class="teacher-card">
+    <!-- بنر المدرس العريض في الأعلى -->
+    <div class="banner-container">
+        <img src="imgs/arabic/mohamed ghazal.jpg" alt="مستر خالد صقر" class="teacher-banner">
+    </div>
+    
+    <!-- محتوى الكارت (الاسم، النبذة، وأسلوب الشرح) -->
+    <div class="card-content">
+        <h3 class="teacher-name">مستر محمد غزال</h3>
+        <p class="teacher-bio">"مهندس اللغة العربية.. ساحر النحو والبلاغة بأقصر الطرق"
+مستر محمد حمدي غزال هو أحد 
+المدرسين المتميزين جداً في تدريس اللغة العربية للثانوية العامة.
+ عُرف بأسلوبه الراقي والهادئ، وقدرته على إعادة صياغة المنهج بطريقة ذكية وعصرية. 
+هو المدرس اللي بيعرف يفك عُقدة النحو والبلاغة عند الطلبة من غير كلكعة
+، وبيركز جداً على نواتج التعلم وفهم عمق السؤال بذكاء وهدوء.</p>
+        
+        <!-- الميزة الذكية التي اقترحتِها: ملاءمة أسلوب الطالب -->
+        <div class="learning-style-section">
+            <span class="style-title">مناسب جداً لـ:</span>
+            <div class="tags-container">
+                <span class="tag visual">الطلاب البصريين</span>
+                <span class="tag practical">عشاق التفاصيل و التحليل والشمولية </span>
+            </div>
+        </div>
+        
+        <!-- زر الانتقال الحماسي -->
+        <a href="https://www.youtube.com/results?search_query=%D9%85%D8%AD%D9%85%D8%AF+%D8
+  %AD%D9%85%D8%AF%D9%8A+%D8%BA%D8%B2%D8%A7%D9%84"" target="_blank" class="visit-btn">
+            <span>ابدأ التعلم الآن</span>
+            <i class="fas fa-play-circle"></i>
+        </a>
+    </div>
+</div>
+
+
+
+
+
+
+  <!--محمد صفوت-->
+  <a href="https://www.youtube.com/@MrMoSafwat">
+            <center>
+        <div>
+            <img src="imgs/arabic/mohamed safwat.jpg" class="reda">
+        </div></center>
+    </a>
+
+
+
+   <!--عمر مكاوي -->
+imgs/english/omar mekawy.jpg
+
+        <h3 class="teacher-name">مستر عمر مكاوي </h3>
+      <p class="teacher-bio"> رائد المهارات والتأسيس 
+         الاحترافي.. حل عقدة القطع والترجمة بأسلوب تحليلي ذكي"
+مستر عمر مكاوي هو 
+أحد المعالم البارزة في تدريس الإنجليزية للثانوية العامة.
+ يتميز بأسلوبه الأكاديمي، المرتب، والذكي للغاية. 
+يركز بشكل أساسي على تمكين الطالب من مهارات المادة (Skills) 
+والتعامل مع القطع الطويلة والترجمة الصعبة بدون خوف، 
+من خلال تعليمه استراتيجيات التخمين والتحليل واستبعاد الإجابات الخاطئة. هو 
+المدرس المثالي للطلاب الذين يطمحون لتأسيس حقيقي قوي والتقفيل بذكاء وثقة.</p>.
+
+
+ <span class="tag visual">الطلاب السمعيين و التحليليين والبصريين</span>
+                <span class="tag practical">للطلاب الذين يفضلون التركيز على المهارات، حل عقدة القطع والترجمة،</span>
+
+
+https://www.youtube.com/@omarmeckawy117

@@ -1,0 +1,136 @@
+.reda{
+     width:93% ;
+    height: 300px;
+    border-radius: 35px;
+    transition: 0.5s;
+}
+
+.reda:hover{
+     width:100% ;
+    height: 350px;
+    border-radius: 45px;
+    box-shadow: 10px 10px 8px blue;
+}
+
+
+
+/* تنسيق الكارت الأساسي */
+.teacher-card {
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+    margin: 25px auto;
+    max-width: 47%;
+    overflow: hidden;
+    transition: all 0.3s ease-in-out;
+    direction: rtl; /* ليكون متناسقاً مع اللغة العربية */
+    display: inline-block;
+    margin-left: 25px;
+}
+
+.teacher-card4 {
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+    margin: 25px auto;
+    max-width: 47%;
+    overflow: hidden;
+    transition: all 0.3s ease-in-out;
+    direction: rtl; /* ليكون متناسقاً مع اللغة العربية */
+    display: inline-block;
+    margin-left: 25px;
+    margin-top: 20px;
+}
+
+
+/* تأثير حماسي عند مرور الماوس (يتأرجح الكارت قليلاً وتزداد ظلاله) */
+.teacher-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+/* ضبط البنر */
+.teacher-banner {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* ضبط البنر */
+.teacher-banner4 {
+    width: 100%;
+    height: 120px;
+    display: block;
+}
+
+
+/* محتوى الكارت */
+.card-content {
+    padding: 20px 25px;
+}
+
+.teacher-name {
+    font-size: 22px;
+    color: #2c3e50;
+    margin-bottom: 2px;
+     margin-top: 1px;
+}
+
+.teacher-bio {
+    font-size: 15px;
+    color: #7f8c8d;
+    line-height: 1.6;
+    margin-bottom: 5px;
+}
+
+/* تنسيق وسوم أسلوب المذاكرة */
+.learning-style-section {
+    margin-bottom: 20px;
+    border-top: 1px solid #dba9a9;
+    padding-top: 15px;
+}
+
+.style-title {
+    font-size: 14px;
+    font-weight: bold;
+    color: #85a5c5;
+    margin-left: 10px;
+}
+
+.tags-container {
+    display: inline-flex;
+    gap: 10px;
+}
+
+.tag {
+    padding: 5px 12px;
+    border-radius: 15px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+/* ألوان مخصصة لكل نوع استيعاب */
+.tag.visual { background: #e3f2fd; color: #1e88e5; }
+.tag.practical { background: #e8f5e9; color: #43a047; }
+.tag.auditory { background: #fff3e0; color: #fb8c00; }
+
+/* زر الانتقال الحماسي */
+.visit-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: linear-gradient(135deg, #b43d05, #12f395); /* لون ذهبي حماسي */
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.visit-btn:hover {
+    background: linear-gradient(135deg, #b523c2, #e67e22);
+}
+
+

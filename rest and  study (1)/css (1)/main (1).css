@@ -1,0 +1,164 @@
+/* ==========================================================================
+   Rest & Study - Main Stylesheet
+   Based on Logo Identity Colors: Navy, Green, and Gold
+   ========================================================================== */
+
+/* استيراد خط Tajawal العربي الأنيق */
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap');
+
+/* إعدادات وتصفير القيم الافتراضية */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Tajawal', sans-serif;
+}
+
+#www{
+    position:fixed;
+    left:20px;
+    top:20px;
+    padding:10px 18px;
+    border:none;
+    border-radius:8px;
+    background:#D4A63A;
+    color:white;
+    cursor:pointer;
+    font-size:16px;
+}
+
+/* تنسيق جسم الصفحة والخلفية */
+body {
+    background: linear-gradient(135deg, #f4f7f6 0%, #eef2f5 100%);
+    color: #1a2e40; /* كحلي داكن للنصوص لراحة العين */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 3rem 1.5rem;
+    min-height: 100vh;
+}
+
+/* تنسيق اللوجو */
+.logo {
+    max-width: 500px;
+    height: auto;
+    margin-bottom: 2.5rem;
+    border-radius:20px;
+    transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.logo:hover {
+    transform: scale(1.05) rotate(1deg);
+}
+
+/* حاويات النصوص والفقرات التعريفية */
+.div1 {
+    background: #ffffff;
+    max-width: 680px;
+    width: 100%;
+    padding: 2rem;
+    border-radius: 20px;
+    margin-bottom: 1.5rem;
+    line-height: 1.8;
+    font-size: 1.15rem;
+    text-align: center;
+    color: #2c3e50;
+    /* حد جانبي خفيف باللون الأخضر المستوحى من اللوجو */
+    border-right: 5px solid #2ecc71; 
+    box-shadow: 0 10px 25px rgba(26, 46, 64, 0.05);
+    transition: border-color 0.3s ease;
+}
+
+.div1:hover {
+    border-right-color: #f1c40f; /* يتحول للذهبي عند التمرير */
+}
+
+/* إبراز الكلمات الهامة داخل النصوص */
+.div1 strong {
+    color: #0f2a4a; /* لون اللوجو الكحلي */
+    font-weight: 700;
+}
+
+/* تنسيق الروابط العامة */
+a {
+    text-decoration: none;
+    width: 100%;
+    max-width: 420px;
+    margin: 0.75rem 0;
+    display: block;
+}
+
+/* الزر الأساسي والمميز: منظم الوقت الذكي (باللون الكحلي والذهبي) */
+.timeorganither {
+    background: linear-gradient(135deg, #0f2a4a 0%, #1a4273 100%);
+    color: #ffffff;
+    padding: 1.25rem;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 1.2rem;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(15, 42, 74, 0.3);
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.timeorganither:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 25px rgba(15, 42, 74, 0.45);
+    background: linear-gradient(135deg, #1a4273 0%, #0f2a4a 100%);
+    color: #f1c40f; /* تلوين النص بالذهبي عند الوقوف عليه */
+}
+
+/* أزرار الخدمات الأخرى (باللون الأخضر المريح والمنعش) */
+.request1 {
+    background: #ffffff;
+    color: #27ae60; /* الأخضر المستوحى من كرسي الراحة في اللوجو */
+    padding: 1.15rem;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    text-align: center;
+    border: 2px solid #a9dfbf;
+    box-shadow: 0 6px 15px rgba(39, 174, 96, 0.05);
+    transition: all 0.3s ease;
+}
+
+.request1 p, .request1 center {
+    display: inline;
+    font-weight: inherit;
+}
+
+.request1:hover {
+    transform: translateY(-4px);
+    background: #27ae60;
+    color: #ffffff; /* ينعكس اللون ليصبح كاملاً بالأخضر والكتابة بيضاء */
+    border-color: #27ae60;
+    box-shadow: 0 10px 22px rgba(39, 174, 96, 0.3);
+}
+
+/* تحسين التجاوب مع شاشات الهواتف المحمولة */
+@media (max-width: 480px) {
+    body {
+        padding: 2rem 1rem;
+    }
+    
+    .logo {
+        max-width: 170px;
+        margin-bottom: 2rem;
+    }
+
+    .div1 {
+        font-size: 1rem;
+        padding: 1.5rem;
+    }
+
+    .timeorganither {
+        font-size: 1.1rem;
+        padding: 1rem;
+    }
+
+    .request1 {
+        font-size: 1rem;
+        padding: 1rem;
+    }
+}
